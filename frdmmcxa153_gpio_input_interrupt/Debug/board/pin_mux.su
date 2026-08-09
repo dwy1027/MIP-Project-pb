@@ -1,0 +1,7 @@
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/drivers/fsl_clock.h:539:20:CLOCK_EnableClock	32	static
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/drivers/fsl_reset.h:204:20:RESET_ReleasePeripheralReset	16	static
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/drivers/fsl_port.h:360:20:PORT_SetPinConfig	32	static
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/drivers/fsl_port.h:463:20:PORT_SetPinMux	24	static
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/drivers/fsl_gpio.h:482:20:GPIO_SetPinInterruptConfig	24	static
+../board/pin_mux.c:38:6:BOARD_InitBootPins	8	static
+../board/pin_mux.c:68:6:BOARD_InitPins	32	static

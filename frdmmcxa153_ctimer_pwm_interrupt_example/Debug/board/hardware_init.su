@@ -1,0 +1,2 @@
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/drivers/fsl_clock.h:539:20:CLOCK_EnableClock	32	static
+../board/hardware_init.c:16:6:BOARD_InitHardware	8	static

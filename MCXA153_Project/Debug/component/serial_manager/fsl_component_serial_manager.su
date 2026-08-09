@@ -1,0 +1,17 @@
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/drivers/fsl_common_arm.h:944:24:DisableGlobalIRQ	16	static
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/drivers/fsl_common_arm.h:970:20:EnableGlobalIRQ	24	static
+../component/serial_manager/fsl_component_serial_manager.c:444:32:SerialManager_StartWriting	32	static
+../component/serial_manager/fsl_component_serial_manager.c:506:32:SerialManager_StartReading	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1281:32:SerialManager_Write	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1298:32:SerialManager_Read	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1316:25:SerialManager_Init	24	static
+../component/serial_manager/fsl_component_serial_manager.c:1533:25:SerialManager_Deinit	24	static
+../component/serial_manager/fsl_component_serial_manager.c:1612:25:SerialManager_OpenWriteHandle	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1649:25:SerialManager_CloseWriteHandle	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1683:25:SerialManager_OpenReadHandle	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1723:25:SerialManager_CloseReadHandle	32	static
+../component/serial_manager/fsl_component_serial_manager.c:1755:25:SerialManager_WriteBlocking	24	static
+../component/serial_manager/fsl_component_serial_manager.c:1764:25:SerialManager_ReadBlocking	24	static
+../component/serial_manager/fsl_component_serial_manager.c:2011:25:SerialManager_EnterLowpower	24	static
+../component/serial_manager/fsl_component_serial_manager.c:2067:25:SerialManager_ExitLowpower	24	static
+../component/serial_manager/fsl_component_serial_manager.c:2131:6:SerialManager_SetLowpowerCriticalCb	16	static

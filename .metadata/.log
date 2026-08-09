@@ -1,0 +1,1728 @@
+!SESSION 2026-03-29 00:08:32.598 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=es_ES
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY com.nxp.mcuxpresso.core.datamodels 1 0 2026-03-29 00:08:51.494
+!MESSAGE Recreating part support. No part support available.
+
+!ENTRY com.nxp.mcuxpresso.core.datamodels 1 0 2026-03-29 00:27:17.224
+!MESSAGE The device 'MCXA153' (version='1.0.0') from SDK 'SDK_2.x_FRDM-MCXA153' (version='25.12.00', build='epluginsite816 2026-03-26') will be installed.
+
+!ENTRY com.nxp.mcuxpresso.core.datamodels 1 0 2026-03-29 00:27:20.122
+!MESSAGE The device 'MCXA153' (version='1.0.0') from SDK 'SDK_2.x_FRDM-MCXA153' (version='25.12.00', build='epluginsite816 2026-03-26') will be installed.
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-29 00:38:32.053
+!MESSAGE Indexed 'frdmmcxa153_ctimer_match_example' (21 sources, 84 headers) in 3,14 sec: 7.066 declarations; 18.100 references; 0 unresolved inclusions; 12 syntax errors; 37 unresolved names (0,15 %)
+
+!ENTRY com.crt.log 1 0 2026-03-29 00:57:29.205
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 00:57:29.209
+!MESSAGE RedlinkServer telnet session connected on port 3025->53908 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 00:59:05.385
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=43829, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 00:59:06.394
+!MESSAGE Telnet session connected on port 3330->47990 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 00:59:58.364
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_match_example LinkServer Debug'.
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:01:07.356
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 01:01:08.362
+!MESSAGE RedlinkServer telnet session connected on port 3025->42230 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:01:12.698
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=37703, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 01:01:13.751
+!MESSAGE Telnet session connected on port 3330->47224 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:03:22.029
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 01:03:23.030
+!MESSAGE RedlinkServer telnet session connected on port 3025->57776 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:03:30.015
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=45003, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 01:03:31.061
+!MESSAGE Telnet session connected on port 3330->55240 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 01:03:31.422
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:12:30.795
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 01:12:31.796
+!MESSAGE RedlinkServer telnet session connected on port 3025->44398 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:12:38.486
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=44903, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 01:12:39.516
+!MESSAGE Telnet session connected on port 3330->48970 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:13:32.818
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 01:13:33.819
+!MESSAGE RedlinkServer telnet session connected on port 3025->56270 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 01:13:37.049
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_match_example LinkServer Debug'.
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 01:13:37.982
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_match_example LinkServer Debug'.
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 01:13:38.730
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_match_example LinkServer Debug'.
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:13:40.691
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=38881, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 01:13:41.718
+!MESSAGE Telnet session connected on port 3330->43132 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 01:13:41.983
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.jface 2 0 2026-03-29 01:13:44.735
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-03-29 01:13:44.735
+!MESSAGE A conflict occurred for CTRL+INSERT:
+Binding(CTRL+INSERT,
+	ParameterizedCommand(Command(org.eclipse.tm.terminal.copy,Copy,
+		,
+		Category(org.eclipse.tm.terminal.category1,Terminal view commands,Terminal view commands,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.tm.terminal.copy"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.tm.terminal.EditContext,,,system)
+Binding(CTRL+INSERT,
+	ParameterizedCommand(Command(org.eclipse.ui.edit.copy,Copy,
+		Copy the selection to the clipboard,
+		Category(org.eclipse.ui.category.edit,Edit,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.ui.edit.copy"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.dialogAndWindow,,,system)
+Binding(CTRL+INSERT,
+	ParameterizedCommand(Command(AnsiConsole.command.copy_without_escapes,Copy Text Without ANSI Escapes,
+		Copy the console content to clipboard, removing the escape sequences,
+		Category(AnsiConsole.command.categoryid,ANSI Support Commands,null,true),
+		WorkbenchHandlerServiceHandler("AnsiConsole.command.copy_without_escapes"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.console.ConsoleView,,,system)
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:16:39.427
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 01:16:40.428
+!MESSAGE RedlinkServer telnet session connected on port 3025->36658 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 01:16:52.214
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=43987, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 01:16:53.217
+!MESSAGE Telnet session connected on port 3330->37252 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 01:16:53.540
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:13:33.057
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 14:13:34.058
+!MESSAGE RedlinkServer telnet session connected on port 3025->40440 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:13:40.607
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=39843, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 14:13:41.612
+!MESSAGE Telnet session connected on port 3330->41846 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:23:49.736
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 14:23:50.737
+!MESSAGE RedlinkServer telnet session connected on port 3025->53142 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:23:59.724
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=42151, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 14:24:00.730
+!MESSAGE Telnet session connected on port 3330->49810 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 14:24:09.095
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_match_example LinkServer Debug'.
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:24:21.104
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 14:24:22.106
+!MESSAGE RedlinkServer telnet session connected on port 3025->39430 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:24:28.353
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=40255, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 14:24:29.362
+!MESSAGE Telnet session connected on port 3330->35934 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:25:12.433
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 14:25:13.435
+!MESSAGE RedlinkServer telnet session connected on port 3025->46108 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:25:19.355
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=39543, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 14:25:20.363
+!MESSAGE Telnet session connected on port 3330->37978 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:26:18.246
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 14:26:19.247
+!MESSAGE RedlinkServer telnet session connected on port 3025->41050 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 14:26:25.119
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35351, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 14:26:26.174
+!MESSAGE Telnet session connected on port 3330->38198 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:18:20.423
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:18:21.425
+!MESSAGE RedlinkServer telnet session connected on port 3025->43732 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:18:30.756
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=43779, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:18:31.760
+!MESSAGE Telnet session connected on port 3330->36768 @ 127.0.0.1
+!SESSION 2026-03-29 15:19:07.570 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=es_ES
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-03-29 15:19:14.949
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:19:29.041
+!MESSAGE Error while terminating processes started by process with pid=39288
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:19:29.047
+!MESSAGE Terminating orphan process: crt_emu_cm_redlink, with pid=39288 completed succesfully
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:19:29.132
+!MESSAGE Error while terminating processes started by process with pid=39132
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:19:29.136
+!MESSAGE Terminating orphan process: redlinkserv, with pid=39132 completed succesfully
+
+!ENTRY com.nxp.swtools.kex.api.internal.MfactApiClient 4 0 2026-03-29 15:19:29.889
+!MESSAGE [NETWORK] listConfigs - unknown host mcuxpresso.nxp.com
+
+!ENTRY com.nxp.swtools.kex.api.internal.MfactApiClient 4 0 2026-03-29 15:19:29.897
+!MESSAGE [NETWORK] getProcessor - unknown host mcuxpresso.nxp.com
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:19:38.230
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:19:38.238
+!MESSAGE RedlinkServer telnet session connected on port 3025->40794 @ 127.0.0.1
+
+!ENTRY com.crt.log 4 -1 2026-03-29 15:19:41.710
+!MESSAGE Unable to connect to repository https://mcuxpresso.nxp.com/eclipse/sdk/artifacts.xml
+!STACK 0
+java.lang.Exception: org.eclipse.equinox.p2.core.ProvisionException: Unable to connect to repository https://mcuxpresso.nxp.com/eclipse/sdk/artifacts.xml
+	at com.crt.utils.general.Reporter.log(Reporter.java:592)
+	at com.nxp.mcuxpresso.core.datamodels.ui.jobs.RefreshSDKRepoJob.run(RefreshSDKRepoJob.java:278)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.equinox.p2.core.ProvisionException: Unable to connect to repository https://mcuxpresso.nxp.com/eclipse/sdk/artifacts.xml
+	at org.eclipse.equinox.internal.p2.repository.CacheManager.createCache(CacheManager.java:250)
+	at org.eclipse.equinox.internal.p2.artifact.repository.simple.SimpleArtifactRepositoryFactory.getLocalFile(SimpleArtifactRepositoryFactory.java:68)
+	at org.eclipse.equinox.internal.p2.artifact.repository.simple.SimpleArtifactRepositoryFactory.load(SimpleArtifactRepositoryFactory.java:92)
+	at org.eclipse.equinox.internal.p2.artifact.repository.simple.SimpleArtifactRepositoryFactory.load(SimpleArtifactRepositoryFactory.java:80)
+	at org.eclipse.equinox.internal.p2.artifact.repository.ArtifactRepositoryManager.factoryLoad(ArtifactRepositoryManager.java:92)
+	at org.eclipse.equinox.internal.p2.repository.helpers.AbstractRepositoryManager.loadRepository(AbstractRepositoryManager.java:791)
+	at org.eclipse.equinox.internal.p2.repository.helpers.AbstractRepositoryManager.loadRepository(AbstractRepositoryManager.java:689)
+	at org.eclipse.equinox.internal.p2.repository.helpers.AbstractRepositoryManager.basicRefreshRepository(AbstractRepositoryManager.java:205)
+	at org.eclipse.equinox.internal.p2.artifact.repository.ArtifactRepositoryManager.refreshRepository(ArtifactRepositoryManager.java:136)
+	at com.nxp.mcuxpresso.core.datamodels.ui.jobs.RefreshSDKRepoJob.run(RefreshSDKRepoJob.java:179)
+	... 1 more
+Caused by: java.net.ConnectException
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1055)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:198)
+	at java.net.http/jdk.internal.net.http.AsyncSSLConnection.connectAsync(AsyncSSLConnection.java:56)
+	at java.net.http/jdk.internal.net.http.Http2Connection.createAsync(Http2Connection.java:378)
+	at java.net.http/jdk.internal.net.http.Http2ClientImpl.getConnectionFor(Http2ClientImpl.java:128)
+	at java.net.http/jdk.internal.net.http.ExchangeImpl.get(ExchangeImpl.java:93)
+	at java.net.http/jdk.internal.net.http.Exchange.establishExchange(Exchange.java:343)
+	at java.net.http/jdk.internal.net.http.Exchange.responseAsyncImpl0(Exchange.java:475)
+	at java.net.http/jdk.internal.net.http.Exchange.responseAsyncImpl(Exchange.java:380)
+	at java.net.http/jdk.internal.net.http.Exchange.responseAsync(Exchange.java:372)
+	at java.net.http/jdk.internal.net.http.MultiExchange.responseAsyncImpl(MultiExchange.java:408)
+	at java.net.http/jdk.internal.net.http.MultiExchange.lambda$responseAsyncImpl$7(MultiExchange.java:449)
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
+	at java.base/java.util.concurrent.CompletableFuture.uniHandleStage(CompletableFuture.java:950)
+	at java.base/java.util.concurrent.CompletableFuture.handle(CompletableFuture.java:2340)
+	at java.net.http/jdk.internal.net.http.MultiExchange.responseAsyncImpl(MultiExchange.java:439)
+	at java.net.http/jdk.internal.net.http.MultiExchange.lambda$responseAsync0$2(MultiExchange.java:341)
+	at java.base/java.util.concurrent.CompletableFuture$UniCompose.tryFire(CompletableFuture.java:1150)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.nio.channels.UnresolvedAddressException
+	at java.base/sun.nio.ch.Net.checkAddress(Net.java:149)
+	at java.base/sun.nio.ch.Net.checkAddress(Net.java:157)
+	at java.base/sun.nio.ch.SocketChannelImpl.checkRemote(SocketChannelImpl.java:816)
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:839)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:183)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:569)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:185)
+	... 21 more
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:19:46.771
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=32953, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:19:47.814
+!MESSAGE Telnet session connected on port 3330->49428 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:21:00.233
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:21:01.234
+!MESSAGE RedlinkServer telnet session connected on port 3025->43590 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:23:48.838
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=39621, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:23:49.893
+!MESSAGE Telnet session connected on port 3330->33164 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 15:29:58.343
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_match_example LinkServer Debug'.
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 15:30:15.784
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_match_example LinkServer Debug'.
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:30:32.273
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:30:33.274
+!MESSAGE RedlinkServer telnet session connected on port 3025->52220 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:30:45.914
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=43811, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:30:46.964
+!MESSAGE Telnet session connected on port 3330->53702 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:32:02.461
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:32:03.463
+!MESSAGE RedlinkServer telnet session connected on port 3025->34434 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:32:17.798
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=42771, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:32:18.802
+!MESSAGE Telnet session connected on port 3330->58382 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:33:00.944
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:33:01.945
+!MESSAGE RedlinkServer telnet session connected on port 3025->59596 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:33:09.857
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=42497, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:33:10.910
+!MESSAGE Telnet session connected on port 3330->59654 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 15:34:13.002
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_match_example LinkServer Debug'.
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:34:20.693
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:34:21.694
+!MESSAGE RedlinkServer telnet session connected on port 3025->40552 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:34:33.532
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=41119, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:34:34.579
+!MESSAGE Telnet session connected on port 3330->46436 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:35:23.258
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:35:24.259
+!MESSAGE RedlinkServer telnet session connected on port 3025->60350 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:35:33.914
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=36973, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:35:34.918
+!MESSAGE Telnet session connected on port 3330->37248 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:37:37.594
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:37:38.596
+!MESSAGE RedlinkServer telnet session connected on port 3025->53380 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:37:48.697
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=37115, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:37:49.714
+!MESSAGE Telnet session connected on port 3330->54416 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:53:02.528
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:53:03.529
+!MESSAGE RedlinkServer telnet session connected on port 3025->39190 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:53:10.604
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35225, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:53:11.657
+!MESSAGE Telnet session connected on port 3330->54974 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 15:53:11.921
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:54:04.746
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:54:05.747
+!MESSAGE RedlinkServer telnet session connected on port 3025->56174 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:54:12.979
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=40867, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:54:14.003
+!MESSAGE Telnet session connected on port 3330->42706 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 15:54:14.370
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:54:48.501
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:54:48.502
+!MESSAGE RedlinkServer telnet session connected on port 3025->43306 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:54:52.953
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=32853, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:54:54.006
+!MESSAGE Telnet session connected on port 3330->59490 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 15:54:54.323
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:56:59.933
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:57:00.935
+!MESSAGE RedlinkServer telnet session connected on port 3025->39874 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:57:07.774
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=36983, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:57:08.777
+!MESSAGE Telnet session connected on port 3330->36134 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 15:57:09.098
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:57:50.322
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 15:57:51.323
+!MESSAGE RedlinkServer telnet session connected on port 3025->52758 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 15:57:58.367
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=38959, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 15:57:59.370
+!MESSAGE Telnet session connected on port 3330->58186 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 15:57:59.689
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 16:00:40.927
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 16:00:41.928
+!MESSAGE RedlinkServer telnet session connected on port 3025->56746 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 16:00:48.362
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35129, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 16:00:49.415
+!MESSAGE Telnet session connected on port 3330->33446 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 16:00:49.678
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 16:04:07.415
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 16:04:08.416
+!MESSAGE RedlinkServer telnet session connected on port 3025->44340 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 16:04:16.741
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=39387, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 16:04:17.745
+!MESSAGE Telnet session connected on port 3330->45082 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 16:04:18.063
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 16:04:53.972
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 16:04:54.973
+!MESSAGE RedlinkServer telnet session connected on port 3025->48090 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 16:05:01.049
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=38015, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 16:05:02.098
+!MESSAGE Telnet session connected on port 3330->46160 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 16:05:02.415
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 16:15:32.165
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 16:15:33.166
+!MESSAGE RedlinkServer telnet session connected on port 3025->34766 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 16:15:39.561
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=34623, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 16:15:40.563
+!MESSAGE Telnet session connected on port 3330->44440 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 16:15:40.883
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-29 17:13:22.361
+!MESSAGE Indexed 'frdmmcxa153_ctimer_pwm_interrupt_example' (21 sources, 84 headers) in 1,18 sec: 7.083 declarations; 18.152 references; 0 unresolved inclusions; 12 syntax errors; 37 unresolved names (0,15 %)
+
+!ENTRY com.crt.log 1 0 2026-03-29 17:33:50.803
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 17:33:51.804
+!MESSAGE RedlinkServer telnet session connected on port 3025->49710 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 17:34:01.676
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=40123, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 17:34:02.702
+!MESSAGE Telnet session connected on port 3330->40668 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 17:34:03.058
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:40:41.748
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 18:40:42.749
+!MESSAGE RedlinkServer telnet session connected on port 3025->39092 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:40:47.104
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=43173, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 18:40:48.157
+!MESSAGE Telnet session connected on port 3330->54084 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:44:22.328
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 18:44:23.330
+!MESSAGE RedlinkServer telnet session connected on port 3025->35112 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:44:25.962
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=36443, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 18:44:26.966
+!MESSAGE Telnet session connected on port 3330->37970 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 18:44:27.236
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-03-29 18:44:41.268
+!MESSAGE 10: Could not start execution from stop
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-03-29 18:44:41.268
+!MESSAGE 10: Could not start execution from stop
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-03-29 18:44:41.268
+!MESSAGE Wire ACK Fault in DAP access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-03-29 18:44:41.268
+!MESSAGE Debugging context: frdmmcxa153_ctimer_pwm_interrupt_example LinkServer Debug
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-03-29 18:45:03.054
+!MESSAGE Request for monitor: 'RequestMonitor (org.eclipse.cdt.dsf.gdb.service.GDBRunControl_7_0_NS$16@3c5673ee): Status ERROR: org.eclipse.cdt.dsf.gdb code=10001 Connection is shut down' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10001 2026-03-29 18:45:03.054
+!MESSAGE Connection is shut down
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:45:03.085
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 18:45:04.086
+!MESSAGE RedlinkServer telnet session connected on port 3025->51832 @ 127.0.0.1
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-03-29 18:45:12.399
+!MESSAGE Request for monitor: 'RequestMonitor (org.eclipse.cdt.dsf.concurrent.ImmediateRequestMonitor@66364ae3): Status ERROR: org.eclipse.cdt.dsf.gdb code=10004 Suspend operation timeout.' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-03-29 18:45:12.399
+!MESSAGE Suspend operation timeout.
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:48:28.984
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 18:48:29.985
+!MESSAGE RedlinkServer telnet session connected on port 3025->42818 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-03-29 18:48:33.177
+!MESSAGE There is already a running debug session for the launch configuration 'frdmmcxa153_ctimer_pwm_interrupt_example LinkServer Debug'.
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:48:36.070
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=37249, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 18:48:37.119
+!MESSAGE Telnet session connected on port 3330->47236 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 18:48:37.485
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:49:57.721
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 18:49:58.722
+!MESSAGE RedlinkServer telnet session connected on port 3025->49880 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:50:02.966
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=41377, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 18:50:04.016
+!MESSAGE Telnet session connected on port 3330->56728 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 18:50:04.282
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:52:51.923
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 18:52:52.924
+!MESSAGE RedlinkServer telnet session connected on port 3025->50276 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 18:52:55.581
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=37089, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 18:52:56.634
+!MESSAGE Telnet session connected on port 3330->37066 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 18:52:56.900
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:07:49.765
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:07:50.766
+!MESSAGE RedlinkServer telnet session connected on port 3025->58080 @ 127.0.0.1
+
+!ENTRY com.crt.log 4 -1 2026-03-29 19:08:53.589
+!MESSAGE Program file does not exist
+!STACK 0
+java.lang.Exception: org.eclipse.core.runtime.CoreException: Program file does not exist
+	at com.crt.utils.general.Reporter.log(Reporter.java:592)
+	at com.crt.utils.general.SymbolWrapper$SymbolsManager$2.run(SymbolWrapper.java:130)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.core.runtime.CoreException: Program file does not exist
+	at org.eclipse.cdt.dsf.gdb.launching.LaunchUtils.abort(LaunchUtils.java:195)
+	at org.eclipse.cdt.dsf.gdb.launching.LaunchUtils.verifyProgramPath(LaunchUtils.java:129)
+	at com.crt.utils.general.SymbolWrapper.getGlobals(SymbolWrapper.java:407)
+	at com.crt.utils.general.SymbolWrapper$SymbolsManager.getSymbols(SymbolWrapper.java:183)
+	at com.crt.utils.general.SymbolWrapper$SymbolsManager$2.run(SymbolWrapper.java:128)
+	... 1 more
+Caused by: java.io.FileNotFoundException: /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug/frdmmcxa153_ctimer_pwm_interrupt_example.axf not found
+	at org.eclipse.cdt.dsf.gdb.launching.LaunchUtils.verifyProgramPath(LaunchUtils.java:130)
+	... 4 more
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:08:57.341
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=42917, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:08:58.345
+!MESSAGE Telnet session connected on port 3330->44820 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:08:58.710
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:12:14.799
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:12:15.799
+!MESSAGE RedlinkServer telnet session connected on port 3025->48148 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:12:35.609
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=45033, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:12:36.634
+!MESSAGE Telnet session connected on port 3330->41282 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:12:36.953
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 5012 2026-03-29 19:13:20.543
+!MESSAGE Error in final launch sequence:
+
+Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+!STACK 1
+org.eclipse.core.runtime.CoreException: Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.concurrent.Query.get(Query.java:112)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugSession(GdbLaunchDelegate.java:252)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugger(GdbLaunchDelegate.java:109)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launch(GdbLaunchDelegate.java:97)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:805)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:716)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1040)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1243)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: java.lang.Exception: Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-03-29 19:13:20.544
+!MESSAGE Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+!STACK 0
+java.lang.Exception: Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 5012 2026-03-29 19:21:03.894
+!MESSAGE Error in final launch sequence:
+
+Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+!STACK 1
+org.eclipse.core.runtime.CoreException: Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.concurrent.Query.get(Query.java:112)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugSession(GdbLaunchDelegate.java:252)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugger(GdbLaunchDelegate.java:109)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launch(GdbLaunchDelegate.java:97)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:805)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:716)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1040)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1243)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: java.lang.Exception: Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-03-29 19:21:03.894
+!MESSAGE Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+!STACK 0
+java.lang.Exception: Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 5012 2026-03-29 19:21:23.853
+!MESSAGE Error in final launch sequence:
+
+Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+!STACK 1
+org.eclipse.core.runtime.CoreException: Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.concurrent.Query.get(Query.java:112)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugSession(GdbLaunchDelegate.java:252)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugger(GdbLaunchDelegate.java:109)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launch(GdbLaunchDelegate.java:97)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:805)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:716)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1040)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1243)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: java.lang.Exception: Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-03-29 19:21:23.853
+!MESSAGE Failed to execute MI command:
+-exec-run
+Error message from debugger back end:
+Don't know how to run.  Try "help target".
+!STACK 0
+java.lang.Exception: Don't know how to run.  Try "help target".
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:21:30.726
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:21:31.727
+!MESSAGE RedlinkServer telnet session connected on port 3025->37692 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:21:35.962
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35993, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:21:37.014
+!MESSAGE Telnet session connected on port 3330->49498 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:21:37.381
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:22:47.993
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:22:48.994
+!MESSAGE RedlinkServer telnet session connected on port 3025->36850 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:22:51.651
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=38383, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:22:52.703
+!MESSAGE Telnet session connected on port 3330->59198 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:22:52.968
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:26:19.050
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:26:20.051
+!MESSAGE RedlinkServer telnet session connected on port 3025->38876 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:26:22.685
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=32841, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:26:23.738
+!MESSAGE Telnet session connected on port 3330->53300 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:26:24.105
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:31:08.031
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:31:09.032
+!MESSAGE RedlinkServer telnet session connected on port 3025->60902 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:31:11.657
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=44345, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:31:12.709
+!MESSAGE Telnet session connected on port 3330->43802 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:31:13.029
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:34:16.931
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:34:17.932
+!MESSAGE RedlinkServer telnet session connected on port 3025->57782 @ 127.0.0.1
+
+!ENTRY com.crt.log 4 -1 2026-03-29 19:34:54.490
+!MESSAGE Program file does not exist
+!STACK 0
+java.lang.Exception: org.eclipse.core.runtime.CoreException: Program file does not exist
+	at com.crt.utils.general.Reporter.log(Reporter.java:592)
+	at com.crt.utils.general.SymbolWrapper$SymbolsManager$2.run(SymbolWrapper.java:130)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.core.runtime.CoreException: Program file does not exist
+	at org.eclipse.cdt.dsf.gdb.launching.LaunchUtils.abort(LaunchUtils.java:195)
+	at org.eclipse.cdt.dsf.gdb.launching.LaunchUtils.verifyProgramPath(LaunchUtils.java:129)
+	at com.crt.utils.general.SymbolWrapper.getGlobals(SymbolWrapper.java:407)
+	at com.crt.utils.general.SymbolWrapper$SymbolsManager.getSymbols(SymbolWrapper.java:183)
+	at com.crt.utils.general.SymbolWrapper$SymbolsManager$2.run(SymbolWrapper.java:128)
+	... 1 more
+Caused by: java.io.FileNotFoundException: /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug/frdmmcxa153_ctimer_pwm_interrupt_example.axf not found
+	at org.eclipse.cdt.dsf.gdb.launching.LaunchUtils.verifyProgramPath(LaunchUtils.java:130)
+	... 4 more
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:34:58.407
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=42205, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:34:59.459
+!MESSAGE Telnet session connected on port 3330->60208 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:34:59.819
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:36:01.429
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:36:02.430
+!MESSAGE RedlinkServer telnet session connected on port 3025->56640 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:36:05.087
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=41201, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:36:06.090
+!MESSAGE Telnet session connected on port 3330->46416 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:36:06.356
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:41:15.991
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:41:16.992
+!MESSAGE RedlinkServer telnet session connected on port 3025->47440 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:41:23.903
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=42741, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:41:24.956
+!MESSAGE Telnet session connected on port 3330->55654 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:41:25.321
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:43:16.011
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:43:17.012
+!MESSAGE RedlinkServer telnet session connected on port 3025->40382 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:43:23.533
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=38007, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:43:24.585
+!MESSAGE Telnet session connected on port 3330->55040 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:43:24.946
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:43:56.789
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:43:57.790
+!MESSAGE RedlinkServer telnet session connected on port 3025->34544 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:44:00.445
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=41277, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:44:01.498
+!MESSAGE Telnet session connected on port 3330->35528 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:44:01.761
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:44:39.532
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:44:40.532
+!MESSAGE RedlinkServer telnet session connected on port 3025->36822 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:44:44.757
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=44041, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:44:45.810
+!MESSAGE Telnet session connected on port 3330->41340 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:46:17.518
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:46:18.518
+!MESSAGE RedlinkServer telnet session connected on port 3025->42778 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:46:25.436
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35637, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:46:26.489
+!MESSAGE Telnet session connected on port 3330->57618 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:46:26.811
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:52:25.899
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-29 19:52:26.900
+!MESSAGE RedlinkServer telnet session connected on port 3025->54002 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-29 19:52:33.452
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=36033, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-29 19:52:34.456
+!MESSAGE Telnet session connected on port 3330->59430 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-29 19:52:34.819
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-30 00:11:19.579
+!MESSAGE Indexed 'frdmmcxa153_gpio_input_interrupt' (20 sources, 83 headers) in 0,757 sec: 6.810 declarations; 17.303 references; 0 unresolved inclusions; 12 syntax errors; 37 unresolved names (0,15 %)
+
+!ENTRY com.crt.log 1 0 2026-03-30 00:13:00.711
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 00:13:01.712
+!MESSAGE RedlinkServer telnet session connected on port 3025->35006 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 00:13:10.766
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=45375, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 00:13:11.819
+!MESSAGE Telnet session connected on port 3330->58030 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 00:13:12.177
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 00:13:46.075
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 00:13:47.077
+!MESSAGE RedlinkServer telnet session connected on port 3025->56478 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 00:13:49.686
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=34645, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 00:13:50.738
+!MESSAGE Telnet session connected on port 3330->46716 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:29:10.133
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 01:29:11.134
+!MESSAGE RedlinkServer telnet session connected on port 3025->47818 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:29:13.759
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=41497, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 01:29:14.812
+!MESSAGE Telnet session connected on port 3330->40170 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 01:29:15.175
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:30:31.684
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 01:30:32.685
+!MESSAGE RedlinkServer telnet session connected on port 3025->59190 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:30:36.917
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=45305, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 01:30:37.920
+!MESSAGE Telnet session connected on port 3330->56826 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 01:30:38.184
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:31:31.893
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 01:31:32.893
+!MESSAGE RedlinkServer telnet session connected on port 3025->34188 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:31:37.088
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=39251, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 01:31:38.092
+!MESSAGE Telnet session connected on port 3330->33334 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 01:31:38.355
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:38:54.925
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 01:38:55.926
+!MESSAGE RedlinkServer telnet session connected on port 3025->47522 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:38:58.538
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=37029, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 01:38:59.589
+!MESSAGE Telnet session connected on port 3330->37268 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 01:38:59.959
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:50:32.033
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 01:50:32.038
+!MESSAGE RedlinkServer telnet session connected on port 3025->34886 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:50:34.679
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35653, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 01:50:35.730
+!MESSAGE Telnet session connected on port 3330->52052 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 01:50:36.049
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:53:26.100
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 01:53:27.101
+!MESSAGE RedlinkServer telnet session connected on port 3025->50738 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 01:53:29.743
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=46819, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 01:53:30.746
+!MESSAGE Telnet session connected on port 3330->33234 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 01:53:31.101
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:02:50.827
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:02:51.828
+!MESSAGE RedlinkServer telnet session connected on port 3025->46064 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:02:54.488
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=36721, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:02:55.541
+!MESSAGE Telnet session connected on port 3330->53448 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:02:55.806
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 10004 2026-03-30 02:07:06.707
+!MESSAGE Failed to execute MI command:
+-data-list-register-values x 94
+Error message from debugger back end:
+Invalid thread id: 1
+!STACK 0
+java.lang.Exception: Invalid thread id: 1
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:07:15.810
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:07:16.811
+!MESSAGE RedlinkServer telnet session connected on port 3025->53786 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:07:19.440
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=41543, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:07:20.493
+!MESSAGE Telnet session connected on port 3330->50344 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:07:20.846
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:08:33.132
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:08:34.133
+!MESSAGE RedlinkServer telnet session connected on port 3025->55898 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:08:36.762
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=41663, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:08:37.766
+!MESSAGE Telnet session connected on port 3330->59666 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:08:38.125
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:21:25.905
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:21:26.906
+!MESSAGE RedlinkServer telnet session connected on port 3025->44450 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:21:29.531
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=33475, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:21:30.535
+!MESSAGE Telnet session connected on port 3330->34492 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:21:30.799
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:25:41.052
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:25:42.053
+!MESSAGE RedlinkServer telnet session connected on port 3025->35638 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:25:44.675
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=34673, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:25:45.728
+!MESSAGE Telnet session connected on port 3330->54214 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:25:46.082
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:27:24.162
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:27:25.163
+!MESSAGE RedlinkServer telnet session connected on port 3025->58174 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:27:27.792
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35531, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:27:28.845
+!MESSAGE Telnet session connected on port 3330->58894 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:27:29.202
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:27:46.531
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:27:47.531
+!MESSAGE RedlinkServer telnet session connected on port 3025->45126 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:27:50.180
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=44599, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:27:51.231
+!MESSAGE Telnet session connected on port 3330->35630 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:27:51.501
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-03-30 02:28:39.462
+!MESSAGE 10: Could not start execution from stop: Ee(FF). Redlink interface error 255.
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-03-30 02:28:39.462
+!MESSAGE 10: Could not start execution from stop: Ee(FF). Redlink interface error 255.
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-03-30 02:28:39.462
+!MESSAGE Debugging context: frdmmcxa153_gpio_input_interrupt LinkServer Debug
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-03-30 02:28:43.262
+!MESSAGE Request for monitor: 'RequestMonitor (org.eclipse.cdt.dsf.gdb.service.GDBRunControl_7_0_NS$16@213c6f0a): Status ERROR: org.eclipse.cdt.dsf.gdb code=10001 Connection is shut down' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10001 2026-03-30 02:28:43.262
+!MESSAGE Connection is shut down
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:28:43.293
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:28:44.294
+!MESSAGE RedlinkServer telnet session connected on port 3025->57780 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:30:01.043
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:30:02.044
+!MESSAGE RedlinkServer telnet session connected on port 3025->49076 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:30:04.671
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=36979, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:30:05.724
+!MESSAGE Telnet session connected on port 3330->40032 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:30:05.987
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 10004 2026-03-30 02:31:02.373
+!MESSAGE Failed to execute MI command:
+-data-list-register-values x 94
+Error message from debugger back end:
+Invalid thread id: 1
+!STACK 0
+java.lang.Exception: Invalid thread id: 1
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:35:04.432
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:35:05.433
+!MESSAGE RedlinkServer telnet session connected on port 3025->33070 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:35:08.065
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=37913, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:35:09.118
+!MESSAGE Telnet session connected on port 3330->49980 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:35:09.428
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:36:51.821
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:36:52.822
+!MESSAGE RedlinkServer telnet session connected on port 3025->36778 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:36:55.446
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=36241, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:36:56.500
+!MESSAGE Telnet session connected on port 3330->35514 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:36:56.857
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:40:49.725
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:40:50.727
+!MESSAGE RedlinkServer telnet session connected on port 3025->50962 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:40:53.353
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=33977, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:40:54.377
+!MESSAGE Telnet session connected on port 3330->49550 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:40:54.642
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 10004 2026-03-30 02:42:23.382
+!MESSAGE Failed to execute MI command:
+-data-list-register-values x 94
+Error message from debugger back end:
+Invalid thread id: 1
+!STACK 0
+java.lang.Exception: Invalid thread id: 1
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:43:03.396
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:43:04.397
+!MESSAGE RedlinkServer telnet session connected on port 3025->50010 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:43:07.026
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35889, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:43:08.029
+!MESSAGE Telnet session connected on port 3330->42632 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:43:08.294
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 10004 2026-03-30 02:48:03.184
+!MESSAGE Failed to execute MI command:
+-data-list-register-values x 14
+Error message from debugger back end:
+Invalid thread id: 1
+!STACK 0
+java.lang.Exception: Invalid thread id: 1
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:52:12.011
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:52:13.012
+!MESSAGE RedlinkServer telnet session connected on port 3025->46346 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:52:15.634
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=34731, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:52:16.685
+!MESSAGE Telnet session connected on port 3330->34942 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:52:16.950
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:54:32.458
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 02:54:33.459
+!MESSAGE RedlinkServer telnet session connected on port 3025->39404 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 02:54:36.071
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=40061, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 02:54:37.124
+!MESSAGE Telnet session connected on port 3330->47662 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 02:54:37.446
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 10004 2026-03-30 02:55:54.954
+!MESSAGE Failed to execute MI command:
+-data-list-register-values x 94
+Error message from debugger back end:
+Invalid thread id: 1
+!STACK 0
+java.lang.Exception: Invalid thread id: 1
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.crt.log 1 0 2026-03-30 03:07:05.092
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 03:07:06.093
+!MESSAGE RedlinkServer telnet session connected on port 3025->48680 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 03:07:08.709
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35023, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 03:07:09.759
+!MESSAGE Telnet session connected on port 3330->43254 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 03:07:10.068
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-03-30 03:17:14.467
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-03-30 03:17:15.468
+!MESSAGE RedlinkServer telnet session connected on port 3025->45420 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-03-30 03:17:18.079
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=38659, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-03-30 03:17:19.129
+!MESSAGE Telnet session connected on port 3330->40844 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-03-30 03:17:19.489
+!MESSAGE Unknown SWO data source. Fallback to HID.
+!SESSION 2026-04-27 12:39:28.519 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=es_ES
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-27 12:42:57.539
+!MESSAGE Indexed 'MCXA153_Project' (22 sources, 85 headers) in 1,6 sec: 6.070 declarations; 16.217 references; 0 unresolved inclusions; 12 syntax errors; 36 unresolved names (0,16 %)
+
+!ENTRY com.crt.log 1 0 2026-04-27 12:43:23.896
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-04-27 12:43:23.898
+!MESSAGE RedlinkServer telnet session connected on port 3025->48046 @ 127.0.0.1
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 4 2026-04-27 12:43:32.171
+!MESSAGE NullPointerException while trying to calculated source lookup path. This can be ignored if it occurs while terminating a debug session. See Bug 500988.
+!STACK 0
+java.lang.NullPointerException: Cannot read the array length because "containers" is null
+	at org.eclipse.cdt.dsf.gdb.launching.GdbSourceLookupDirector.collectSubstitutionsPaths(GdbSourceLookupDirector.java:102)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbSourceLookupDirector.collectSubstitutionsPaths(GdbSourceLookupDirector.java:146)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbSourceLookupDirector.getSubstitutionsPaths(GdbSourceLookupDirector.java:72)
+	at org.eclipse.cdt.dsf.gdb.service.GDBSourceLookup.getSubstitutionsPaths(GDBSourceLookup.java:124)
+	at org.eclipse.cdt.dsf.gdb.service.GDBSourceLookup.sourceContainersChanged(GDBSourceLookup.java:139)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbSourceLookupParticipant.sourceContainersChangedOnDispatchThread(GdbSourceLookupParticipant.java:120)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbSourceLookupParticipant$1.run(GdbSourceLookupParticipant.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+!ENTRY com.crt.log 1 0 2026-04-27 12:43:33.004
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=38621, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-04-27 12:43:34.014
+!MESSAGE Telnet session connected on port 3330->47108 @ 127.0.0.1
+
+!ENTRY com.nxp.swtools.periphs.model.yaml.converters 4 0 2026-04-27 12:53:05.285
+!MESSAGE [SDK] No MCU was loaded from YAML
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-04-29 23:32:09.934
+!MESSAGE The workspace will exit with unsaved changes in this session.
+!SESSION 2026-05-04 12:49:18.348 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=es_ES
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-05-04 12:49:24.294
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+!SESSION 2026-05-18 12:42:43.251 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=17.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=es_ES
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-05-18 12:42:52.018
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY com.crt.log 1 0 2026-05-18 12:55:03.339
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 12:55:03.341
+!MESSAGE RedlinkServer telnet session connected on port 3025->35596 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-05-18 12:56:16.974
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35009, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_pwm_interrupt_example/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-05-18 12:56:17.981
+!MESSAGE Telnet session connected on port 3330->50186 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-05-18 12:57:15.839
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 12:57:16.840
+!MESSAGE RedlinkServer telnet session connected on port 3025->50420 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:14:11.121
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:14:12.123
+!MESSAGE RedlinkServer telnet session connected on port 3025->57688 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-05-18 13:14:15.286
+!MESSAGE There is already a running debug session for the launch configuration 'MCXA153_Project LinkServer Debug'.
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:18:30.242
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:18:31.243
+!MESSAGE RedlinkServer telnet session connected on port 3025->56632 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:21:17.480
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:21:18.482
+!MESSAGE RedlinkServer telnet session connected on port 3025->53246 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:40:18.266
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=46635, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-05-18 13:40:19.319
+!MESSAGE Telnet session connected on port 3330->53282 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:40:28.224
+!MESSAGE 15: Target error from Register access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:40:28.224
+!MESSAGE 15: Target error from Register access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:40:28.224
+!MESSAGE Wire ACK Fault in DAP access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:40:28.224
+!MESSAGE Debugging context: MCXA153_Project LinkServer Debug
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-05-18 13:40:35.039
+!MESSAGE Request for monitor: 'RequestMonitor (org.eclipse.cdt.dsf.gdb.service.GDBRunControl_7_0_NS$16@11cf9717): Status ERROR: org.eclipse.cdt.dsf.gdb code=10001 Connection is shut down' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10001 2026-05-18 13:40:35.039
+!MESSAGE Connection is shut down
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:40:35.067
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:40:36.068
+!MESSAGE RedlinkServer telnet session connected on port 3025->52850 @ 127.0.0.1
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-05-18 13:40:43.332
+!MESSAGE Request for monitor: 'RequestMonitor (org.eclipse.cdt.dsf.concurrent.ImmediateRequestMonitor@76b2323): Status ERROR: org.eclipse.cdt.dsf.gdb code=10004 Suspend operation timeout.' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-05-18 13:40:43.332
+!MESSAGE Suspend operation timeout.
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:40:48.935
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:40:49.936
+!MESSAGE RedlinkServer telnet session connected on port 3025->53518 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:40:54.406
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=36677, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-05-18 13:40:55.459
+!MESSAGE Telnet session connected on port 3330->35222 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-05-18 13:40:55.736
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:41:17.950
+!MESSAGE 15: Target error from Register access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:41:17.950
+!MESSAGE 15: Target error from Register access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:41:17.950
+!MESSAGE Wire ACK Fault in DAP access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:41:17.950
+!MESSAGE Debugging context: MCXA153_Project LinkServer Debug
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-05-18 13:42:55.137
+!MESSAGE Request for monitor: '318^error,msg="Could not read registers; remote failure reply '22'"' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-05-18 13:42:55.137
+!MESSAGE Failed to execute MI command:
+-thread-info
+Error message from debugger back end:
+Could not read registers; remote failure reply '22'
+!STACK 0
+java.lang.Exception: Could not read registers; remote failure reply '22'
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:42:55.434
+!MESSAGE 15: Target error from Register access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:42:55.434
+!MESSAGE 15: Target error from Register access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:42:55.434
+!MESSAGE Wire ACK Fault in DAP access
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:42:55.434
+!MESSAGE Debugging context: MCXA153_Project LinkServer Debug
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-05-18 13:42:58.839
+!MESSAGE Request for monitor: 'RequestMonitor (org.eclipse.cdt.dsf.gdb.service.GDBRunControl_7_0_NS$16@1e89bd09): Status ERROR: org.eclipse.cdt.dsf.gdb code=10001 Connection is shut down' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10001 2026-05-18 13:42:58.839
+!MESSAGE Connection is shut down
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:42:58.867
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:42:59.868
+!MESSAGE RedlinkServer telnet session connected on port 3025->53126 @ 127.0.0.1
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-05-18 13:43:07.180
+!MESSAGE Request for monitor: 'RequestMonitor (org.eclipse.cdt.dsf.concurrent.ImmediateRequestMonitor@19cf9c38): Status ERROR: org.eclipse.cdt.dsf.gdb code=10004 Suspend operation timeout.' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-05-18 13:43:07.180
+!MESSAGE Suspend operation timeout.
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:45:10.456
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:45:11.457
+!MESSAGE RedlinkServer telnet session connected on port 3025->35626 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:45:15.987
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=45343, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-05-18 13:45:16.989
+!MESSAGE Telnet session connected on port 3330->50408 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-05-18 13:45:17.262
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-05-18 13:45:44.725
+!MESSAGE Request for monitor: 'RequestMonitor (org.eclipse.cdt.dsf.concurrent.ImmediateRequestMonitor@3cabfc7d): Status ERROR: org.eclipse.cdt.dsf.gdb code=10004 Failed to execute MI command:
+-exec-interrupt
+Error message from debugger back end:
+Stopping Thread 1 failed: T06thread:1; java.lang.Exception: Stopping Thread 1 failed: T06thread:1;' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-05-18 13:45:44.725
+!MESSAGE Failed to execute MI command:
+-exec-interrupt
+Error message from debugger back end:
+Stopping Thread 1 failed: T06thread:1;
+!STACK 0
+java.lang.Exception: Stopping Thread 1 failed: T06thread:1;
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:45:44.941
+!MESSAGE 19: Could not stop execution from running
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:45:44.941
+!MESSAGE 19: Could not stop execution from running
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:45:44.941
+!MESSAGE Cannot halt processor.
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:45:44.941
+!MESSAGE Debugging context: MCXA153_Project LinkServer Debug
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:45:56.611
+!MESSAGE 19: Could not stop execution from running
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:45:56.611
+!MESSAGE 19: Could not stop execution from running
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:45:56.611
+!MESSAGE Cannot halt processor.
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:45:56.611
+!MESSAGE Debugging context: MCXA153_Project LinkServer Debug
+
+!ENTRY org.eclipse.cdt.dsf 4 10005 2026-05-18 13:53:26.985
+!MESSAGE Request for monitor: 'CountingRequestMonitor: Status ERROR: org.eclipse.cdt.dsf code=10004  children=[Status ERROR: org.eclipse.cdt.dsf.gdb code=10004 Failed to execute MI command:
+-exec-interrupt
+Error message from debugger back end:
+Stopping Thread 1 failed: T06thread:1; java.lang.Exception: Stopping Thread 1 failed: T06thread:1;]' resulted in an error.
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 10004 2026-05-18 13:53:26.985
+!MESSAGE Failed to execute MI command:
+-exec-interrupt
+Error message from debugger back end:
+Stopping Thread 1 failed: T06thread:1;
+!STACK 0
+java.lang.Exception: Stopping Thread 1 failed: T06thread:1;
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.processMIOutput(AbstractMIControl.java:1024)
+	at org.eclipse.cdt.dsf.mi.service.command.AbstractMIControl$RxThread.run(AbstractMIControl.java:853)
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:53:27.215
+!MESSAGE 19: Could not stop execution from running
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:53:27.215
+!MESSAGE 19: Could not stop execution from running
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:53:27.215
+!MESSAGE Cannot halt processor.
+!SUBENTRY 1 com.nxp.mcuxpresso.core.debug.support.linkserver 4 0 2026-05-18 13:53:27.215
+!MESSAGE Debugging context: MCXA153_Project LinkServer Debug
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:53:42.980
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:53:43.981
+!MESSAGE RedlinkServer telnet session connected on port 3025->52100 @ 127.0.0.1
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:55:30.021
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:55:31.022
+!MESSAGE RedlinkServer telnet session connected on port 3025->33748 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-05-18 13:55:34.202
+!MESSAGE There is already a running debug session for the launch configuration 'MCXA153_Project LinkServer Debug'.
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-05-18 13:55:34.925
+!MESSAGE There is already a running debug session for the launch configuration 'MCXA153_Project LinkServer Debug'.
+
+!ENTRY com.nxp.mcuxpresso.core.debug 4 0 2026-05-18 13:55:35.646
+!MESSAGE There is already a running debug session for the launch configuration 'MCXA153_Project LinkServer Debug'.
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:55:40.023
+!MESSAGE Starting GDB server [ /usr/local/LinkServer_25.6.131/binaries/crt_emu_cm_redlink, --server, :10989, -msg-port=35613, -g, -mi, -2, -pMCXA153, -vendor=NXP, --bootromstall, 0x40091040, --reset=, -ProbeHandle=1, -CoreIndex=0, -cache=disable, --flash-hashing, --flash-driver=, -x, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/Debug, --flash-dir, /usr/local/LinkServer_25.6.131/binaries/Flash, --flash-dir, /home/eusrig/Documents/MCUXpresso_25.6.136/workspace/.mcuxpressoide_packages_support/MCXA153_support/Flash, --telnet, 3330 ]
+
+!ENTRY com.nxp.mcuxpresso.core.debug 1 0 2026-05-18 13:55:41.075
+!MESSAGE Telnet session connected on port 3330->37570 @ 127.0.0.1
+
+!ENTRY com.nxp.mcuxpresso.trace.core 2 0 2026-05-18 13:55:41.441
+!MESSAGE Unknown SWO data source. Fallback to HID.
+
+!ENTRY com.crt.log 1 0 2026-05-18 13:56:21.481
+!MESSAGE Trying to connect to redlink server on port 3025.
+
+!ENTRY com.nxp.mcuxpresso.core.debug.support.linkserver 1 0 2026-05-18 13:56:22.482
+!MESSAGE RedlinkServer telnet session connected on port 3025->59906 @ 127.0.0.1

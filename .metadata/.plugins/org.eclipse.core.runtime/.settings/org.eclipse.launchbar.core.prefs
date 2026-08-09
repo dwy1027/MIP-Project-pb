@@ -1,0 +1,15 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=linux
+configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:frdmmcxa153_gpio_input_interrupt LinkServer Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:frdmmcxa153_ctimer_match_example LinkServer Debug,org.eclipse.launchbar.core.descriptorType.default\:frdmmcxa153_ctimer_pwm_interrupt_example Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:frdmmcxa153_ctimer_pwm_interrupt_example LinkServer Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:MCXA153_Project LinkServer Debug
+eclipse.preferences.version=1
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:MCXA153_Project\ LinkServer\ Debug/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:frdmmcxa153_ctimer_match_example\ LinkServer\ Debug/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:frdmmcxa153_ctimer_match_example\ LinkServer\ Debug/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:frdmmcxa153_ctimer_pwm_interrupt_example\ LinkServer\ Debug/activeLaunchMode=debug
+org.eclipse.launchbar.core.descriptorType.default\:frdmmcxa153_ctimer_match_example\ LinkServer\ Debug/activeLaunchMode=debug
+org.eclipse.launchbar.core.descriptorType.default\:frdmmcxa153_ctimer_match_example\ LinkServer\ Debug/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
+org.eclipse.launchbar.core.descriptorType.default\:frdmmcxa153_ctimer_pwm_interrupt_example\ Debug/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:frdmmcxa153_ctimer_pwm_interrupt_example\ Debug/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
+org.eclipse.launchbar.core.descriptorType.default\:frdmmcxa153_ctimer_pwm_interrupt_example\ LinkServer\ Debug/activeLaunchMode=debug
+org.eclipse.launchbar.core.descriptorType.default\:frdmmcxa153_ctimer_pwm_interrupt_example\ LinkServer\ Debug/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local

@@ -1,0 +1,6 @@
+"Task Aware Debugger for GDB" version 25.6.0 (202506250844)
+Copyright 2016-2025 NXP
+==================================
+02:49:49.875 INFO: [ZephyrRTOS] .config file could not be read [/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_gpio_input_interrupt/Debug/.config (No existe el archivo o el directorio)]
+02:49:49.875 INFO: [TadModel] DSF session ID 68 has started.
+02:49:56.402 INFO: [TadModel] DSF session ID 68 has ended.

@@ -1,0 +1,100 @@
+/*
+ * Copyright 2016-2026 NXP
+ * All rights reserved.
+ *
+ * SPDX-License-Identifier: BSD-3-Clause
+ */
+
+/**
+ * @file    MCXA153_Project.c
+ * @brief   Application entry point.
+ */
+#include <stdio.h>
+#include "board.h"
+#include "peripherals.h"
+#include "pin_mux.h"
+#include "clock_config.h"
+#include "fsl_debug_console.h"
+/* TODO: insert other include files here. */
+
+/* TODO: insert other definitions and declarations here. */
+
+volatile static bool runing_echo = false;
+volatile static float start_t = 0 ;	//HC-SR04 echo start time
+volatile static float end_t = 0 ;	//HC-SR04 echo end time
+volatile static float distance = 0;	//Distance OBJECT <--> HC-SR04
+
+
+//Echo Rising Edge IRG
+void HCSR04_IRQ_HANDLER(void)
+{
+#if (defined(FSL_FEATURE_PORT_HAS_NO_INTERRUPT) && FSL_FEATURE_PORT_HAS_NO_INTERRUPT) || \
+    (!defined(FSL_FEATURE_SOC_PORT_COUNT))
+    /* Clear external interrupt flag. */
+    GPIO_GpioClearInterruptFlags(BOARD_BOARD_HCSR04_ECHO_GPIO, 1U << BOARD_BOARD_HCSR04_ECHO_PIN);
+#else
+    /* Clear external interrupt flag. */
+    GPIO_PortClearInterruptFlags(BOARD_BOARD_HCSR04_ECHO_GPIO, 1U << BOARD_BOARD_HCSR04_ECHO_PIN);
+#endif
+    /* Change state of button. */
+    end_t =
+    runing_echo = false;
+    SDK_ISR_EXIT_BARRIER;
+}
+
+
+/*
+ * @brief   Application entry point.
+ */
+int main(void) {
+
+	/* Variables for Timer*/
+	ctimer_config_t config;
+	ctimer_match_config_t matchConfig;
+
+    /* Init board hardware. */
+    BOARD_InitBootPins();
+    BOARD_InitBootClocks();
+    BOARD_InitBootPeripherals();
+#ifndef BOARD_INIT_DEBUG_CONSOLE_PERIPHERAL
+    /* Init FSL debug console. */
+    BOARD_InitDebugConsole();
+#endif
+    //Timer init
+
+    /* TODO: add code for timer config */
+    CTIMER_GetDefaultConfig(&config);
+
+    TIMER_Init(CTIMER, &config);
+    //matchConfig (Red LED)
+    matchConfig.enableCounterReset = true;
+    matchConfig.enableCounterStop  = false;
+    matchConfig.matchValue         = CTIMER_CLK_FREQ * 2;
+    matchConfig.outControl         = kCTIMER_Output_Toggle;
+    matchConfig.outPinInitState    = true;
+    matchConfig.enableInterrupt    = false;
+    CTIMER_SetupMatch(CTIMER, CTIMER_MAT_OUT, &matchConfig);
+
+
+
+    /* Enter an infinite loop*/
+    while(1) {
+        //Ping check state
+          if(!runing_echo){
+
+        	/* TODO: add code to ping*/
+          }
+
+          if(distance < threshold){
+          	/*Enter the routine
+          	 * 1) Open the bin
+          	 * 2) Wait until distance > threshold (professor sugestion)
+          	 * 3) Close the bin
+        	 */
+
+        	 /* TODO: code for routine */
+          }
+
+    }
+    return 0 ;
+}

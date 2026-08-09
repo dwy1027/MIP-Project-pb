@@ -1,0 +1,2 @@
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/frdmmcxa153_ctimer_match_example/drivers/fsl_ctimer.h:517:20:CTIMER_StartTimer	16	static
+../source/simple_match.c:38:5:main	40	static

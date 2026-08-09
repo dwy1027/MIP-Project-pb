@@ -1,0 +1,7 @@
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/drivers/fsl_gpio.h:345:20:GPIO_PinWrite	24	static
+/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/drivers/fsl_ctimer.h:358:24:CTIMER_GetTimerCountValue	16	static
+../source/MCXA153_Project.c:39:13:delay_us	16	static
+../source/MCXA153_Project.c:44:13:delay_ms	16	static
+../source/MCXA153_Project.c:55:13:HCSR04_SendTrigger	8	static
+../source/MCXA153_Project.c:72:6:HCSR04_IRQ_HANDLER	8	static
+../source/MCXA153_Project.c:92:5:main	32	static

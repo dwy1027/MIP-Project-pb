@@ -1,0 +1,25 @@
+13:55:38 **** Incremental Build of configuration Debug for project MCXA153_Project ****
+make -r -j8 all 
+Building file: ../source/MCXA153_Project.c
+Invoking: MCU C Compiler
+arm-none-eabi-gcc -D__REDLIB__ -DCPU_MCXA153VLH -DCPU_MCXA153VLH_cm33_nodsp -DSDK_OS_BAREMETAL -DSDK_DEBUGCONSOLE=1 -DCR_INTEGER_PRINTF -DPRINTF_FLOAT_ENABLE=0 -DSERIAL_PORT_TYPE_UART=1 -D__MCUXPRESSO -D__USE_CMSIS -DDEBUG -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/board" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/source" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/component/lists" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/drivers" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/CMSIS" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/CMSIS/m-profile" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/device" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/device/periph" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/utilities" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/component/serial_manager" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/utilities/debug_console" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/utilities/str" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/utilities/debug_console/config" -I"/home/eusrig/Documents/MCUXpresso_25.6.136/workspace/MCXA153_Project/component/uart" -O0 -fno-common -g3 -gdwarf-4 -Wall -c -ffunction-sections -fdata-sections -fno-builtin -fmerge-constants -fmacro-prefix-map="../source/"= -mcpu=cortex-m33+nodsp -mthumb -D__REDLIB__ -fstack-usage -specs=redlib.specs -MMD -MP -MF"source/MCXA153_Project.d" -MT"source/MCXA153_Project.o" -MT"source/MCXA153_Project.d" -o "source/MCXA153_Project.o" "../source/MCXA153_Project.c"
+Finished building: ../source/MCXA153_Project.c
+ 
+Building target: MCXA153_Project.axf
+Invoking: MCU Linker
+arm-none-eabi-gcc -nostdlib -Xlinker -Map="MCXA153_Project.map" -Xlinker --gc-sections -Xlinker -print-memory-usage -Xlinker --sort-section=alignment -Xlinker --cref -mcpu=cortex-m33+nodsp -mthumb -T MCXA153_Project_Debug.ld -o "MCXA153_Project.axf" ./utilities/str/fsl_str.o  ./utilities/debug_console/fsl_debug_console.o  ./utilities/fsl_assert.o  ./startup/startup_mcxa153.o  ./source/MCXA153_Project.o ./source/semihost_hardfault.o  ./drivers/fsl_clock.o ./drivers/fsl_common.o ./drivers/fsl_common_arm.o ./drivers/fsl_ctimer.o ./drivers/fsl_gpio.o ./drivers/fsl_lpuart.o ./drivers/fsl_reset.o ./drivers/fsl_spc.o  ./device/system_MCXA153.o  ./component/uart/fsl_adapter_lpuart.o  ./component/serial_manager/fsl_component_serial_manager.o ./component/serial_manager/fsl_component_serial_port_uart.o  ./component/lists/fsl_component_generic_list.o  ./board/board.o ./board/clock_config.o ./board/peripherals.o ./board/pin_mux.o   
+Memory region         Used Size  Region Size  %age Used
+   PROGRAM_FLASH:       14156 B       128 KB     10.80%
+            SRAM:        3352 B        24 KB     13.64%
+          SRAMX0:           0 B         8 KB      0.00%
+          SRAMX1:           0 B         4 KB      0.00%
+Finished building target: MCXA153_Project.axf
+ 
+Performing post-build steps
+arm-none-eabi-size "MCXA153_Project.axf"; # arm-none-eabi-objcopy -v -O binary "MCXA153_Project.axf" "MCXA153_Project.bin" ; # checksum -p MCXA153 -d "MCXA153_Project.bin";
+   text	   data	    bss	    dec	    hex	filename
+  14152	      4	   3348	  17504	   4460	MCXA153_Project.axf
+ 
+
+13:55:38 Build Finished. 0 errors, 0 warnings. (took 388ms)
+
