@@ -1,10 +1,10 @@
 # MIP-Project-pb
 
-HC-SR04 ultrasonic distance measurement on an NXP FRDM-MCXA153 board.
+University course (classroom) project: HC-SR04 ultrasonic distance measurement on an NXP FRDM-MCXA153 board.
 
 ## English summary
 
-This repository contains an MCUXpresso project for the FRDM-MCXA153. The firmware triggers an HC-SR04 sensor on P2_5, measures the echo pulse on P2_4 with GPIO2 interrupts and CTIMER1, converts the pulse width to centimetres, and prints the result on the debug UART. Distance measurement is implemented in source. The lid open/close routine sketched in the original comments is unfinished because no actuator pin is configured. The firmware has not been re-run on hardware in this cleanup.
+This is a university course (classroom) project. The repository contains an MCUXpresso project for the FRDM-MCXA153. The firmware triggers an HC-SR04 sensor on P2_5, measures the echo pulse on P2_4 with GPIO2 interrupts and CTIMER1, converts the pulse width to centimetres, and prints the result on the debug UART. The firmware was flashed and tested on the board and works. The lid open/close routine sketched in the original comments is unfinished because no actuator pin is configured.
 
 ## What it does
 
@@ -46,7 +46,8 @@ This tree no longer includes a prebuilt `Debug/` directory. A command-line build
 
 ## Status
 
-- Distance measurement: implemented in `MCXA153_Project/source/MCXA153_Project.c`. Not verified on hardware here.
+- This is a university course (classroom) project.
+- Distance measurement: implemented in `MCXA153_Project/source/MCXA153_Project.c`. The firmware was flashed and tested on the FRDM-MCXA153 board and works.
 - Bin/lid open-close routine: unfinished. No servo or motor pin is configured.
 - Generated `BOARD_InitBootClocks()` is empty; `main` applies `BOARD_BootClockFRO12M()` and attaches FRO12M to CTIMER1.
 
