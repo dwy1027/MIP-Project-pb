@@ -1,0 +1,21 @@
+# MCUXpresso / Eclipse workspace metadata
+.metadata/
+.mcuxpressoide_packages_support/
+*_TAD_logs/
+
+# Build output
+Debug/
+Release/
+*.o
+*.d
+*.axf
+*.bin
+*.map
+*.su
+*.lst
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
